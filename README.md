@@ -83,7 +83,8 @@ The project runs in Google Colab with a GPU runtime.
 2. Open `main.ipynb` for the full preprocessing pipeline
 3. Open `train_model.ipynb` for model training
 4. Run the last cell to launch the interactive predictor — it loads the best saved model automatically, no retraining needed. 
-You will have to run the pipeline first then notebook as github does'nt allow >100 mbs to be pushed to the repo.
+
+Note: You will have to run the pipeline first then the training notebook as github does'nt allow >100 mbs to be pushed to the repo.
 
 The predictor accepts a `.wav` or `.webm` file path, or live microphone input via the built-in `record_and_predict` interface.
 
