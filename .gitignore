@@ -1,0 +1,5 @@
+*.keras
+*.npy
+*.h5
+*.pkl
+DATASET/processed dataset/
